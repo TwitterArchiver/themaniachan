@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122689046791241728"
+      ],
+      "media_source_tweet_id": [
+        "2122689056933023885"
+      ]
+    },
+    "author_id": "2047687133708599296",
+    "conversation_id": "2123362221048926579",
+    "created_at": "2026-11-19T10:26:18.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T11:26:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123362221048926579"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1935828166960177152",
+          "start": 3,
+          "username": "zouz0201"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pMr0dyyN8M",
+          "end": 37,
+          "expanded_url": "https://x.com/zouz0201/status/2122689056933023885/photo/1",
+          "media_key": "3_2122689046791241728",
+          "start": 14,
+          "url": "https://t.co/pMr0dyyN8M"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123362221048926579",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2122689046791241728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 178
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122689056933023885",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zouz0201: https://t.co/pMr0dyyN8M"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2122689046791241728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVOcQqawAABk1j.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122689046791241728"
+          ],
+          "media_source_tweet_id": [
+            "2122689056933023885"
+          ]
+        },
+        "author_id": "2047687133708599296",
+        "conversation_id": "2123362221048926579",
+        "created_at": "2026-11-19T10:26:18.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T11:26:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123362221048926579"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1935828166960177152",
+              "start": 3,
+              "username": "zouz0201"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pMr0dyyN8M",
+              "end": 37,
+              "expanded_url": "https://x.com/zouz0201/status/2122689056933023885/photo/1",
+              "media_key": "3_2122689046791241728",
+              "start": 14,
+              "url": "https://t.co/pMr0dyyN8M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123362221048926579",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2122689046791241728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 178
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122689056933023885",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zouz0201: https://t.co/pMr0dyyN8M"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122689046791241728"
+          ]
+        },
+        "author_id": "1935828166960177152",
+        "conversation_id": "2122689056933023885",
+        "created_at": "2026-11-17T13:51:23.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T14:51:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122689056933023885"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pMr0dyyN8M",
+              "end": 23,
+              "expanded_url": "https://x.com/zouz0201/status/2122689056933023885/photo/1",
+              "media_key": "3_2122689046791241728",
+              "start": 0,
+              "url": "https://t.co/pMr0dyyN8M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122689056933023885",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2122689046791241728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 36568,
+          "like_count": 1592,
+          "quote_count": 11,
+          "reply_count": 16,
+          "retweet_count": 178
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/pMr0dyyN8M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2123362221048926579",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 961,
+          "following_count": 362,
+          "like_count": 3508,
+          "listed_count": 2,
+          "media_count": 444,
+          "tweet_count": 2716
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-19T22:33:12.000Z",
+        "description": "喜欢狗叫的别评论骂我的死全家",
+        "id": "1935828166960177152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123235977011646544",
+        "name": "失败作",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1935828166960177152/1751162419",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118789574503829504/7cQsGxFJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1034,
+          "following_count": 109,
+          "like_count": 1402,
+          "listed_count": 1,
+          "media_count": 66,
+          "tweet_count": 1373
+        },
+        "url": "",
+        "username": "zouz0201",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

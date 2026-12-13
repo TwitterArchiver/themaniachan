@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2047687133708599296",
+    "conversation_id": "2121995004260532648",
+    "created_at": "2026-11-16T04:58:15.000Z",
+    "display_text_range": [
+      11,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T05:58:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122192501545255108"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1682742076080021504",
+          "start": 0,
+          "username": "zhsmzyovo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122192501545255108",
+    "in_reply_to_user_id": "1682742076080021504",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121995004260532648",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@zhsmzyovo 好恶心（）能说这种话真十八码了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 661,
+        "media_key": "3_2121994990087983104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLXM19aUAAeM1f.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121994990117343232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLXM2EaUAAv-uT.jpg",
+        "width": 1148
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047687133708599296",
+        "conversation_id": "2121995004260532648",
+        "created_at": "2026-11-16T04:58:15.000Z",
+        "display_text_range": [
+          11,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:58:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122192501545255108"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1682742076080021504",
+              "start": 0,
+              "username": "zhsmzyovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122192501545255108",
+        "in_reply_to_user_id": "1682742076080021504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121995004260532648",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@zhsmzyovo 好恶心（）能说这种话真十八码了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121994990087983104",
+            "3_2121994990117343232"
+          ]
+        },
+        "author_id": "1682742076080021504",
+        "conversation_id": "2121995004260532648",
+        "created_at": "2026-11-15T15:53:28.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T16:53:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121995004260532648"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UXvLf7lXog",
+              "end": 53,
+              "expanded_url": "https://x.com/zhsmzyovo/status/2121995004260532648/photo/1",
+              "media_key": "3_2121994990087983104",
+              "start": 30,
+              "url": "https://t.co/UXvLf7lXog"
+            },
+            {
+              "display_url": "pic.x.com/UXvLf7lXog",
+              "end": 53,
+              "expanded_url": "https://x.com/zhsmzyovo/status/2121995004260532648/photo/2",
+              "media_key": "3_2121994990117343232",
+              "start": 30,
+              "url": "https://t.co/UXvLf7lXog"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121995004260532648",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121994990087983104"
+          },
+          {
+            "media_key": "3_2121994990117343232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 59483,
+          "like_count": 477,
+          "quote_count": 5,
+          "reply_count": 6,
+          "retweet_count": 9
+        },
+        "reply_settings": "other",
+        "text": "死全家的傻逼抖人春雨女大😂😂觉得自己说话很幽默是不是🤮🤮🤮 https://t.co/UXvLf7lXog"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2122192501545255108",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 940,
+          "following_count": 359,
+          "like_count": 3439,
+          "listed_count": 2,
+          "media_count": 435,
+          "tweet_count": 2649
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-22T13:19:17.000Z",
+        "description": "喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵",
+        "id": "1682742076080021504",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2122176255617552558",
+        "name": "账号是猫在用",
+        "pinned_tweet_id": "2118739427287777501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1682742076080021504/1794074857",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119129277568589824/rmtvZbwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6521,
+          "following_count": 52,
+          "like_count": 3733,
+          "listed_count": 7,
+          "media_count": 310,
+          "tweet_count": 1449
+        },
+        "url": "",
+        "username": "zhsmzyovo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

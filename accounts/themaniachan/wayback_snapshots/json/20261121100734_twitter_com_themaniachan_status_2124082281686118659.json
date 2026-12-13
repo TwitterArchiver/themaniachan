@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2047687133708599296",
+    "conversation_id": "2124082281686118659",
+    "created_at": "2026-11-21T10:07:34.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T11:07:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124082281686118659"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 138,
+          "start": 133,
+          "tag": "神人tv"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2120325720920739840",
+          "start": 3,
+          "username": "Kaneshiroiii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124082281686118659",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120336101995061249",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kaneshiroiii: 🔝\n我是kk🐰重生2号机\n本质是个爱o爱自伤的脑残就别和我计较了 \n爱我请投喂我TvT我想交房租\n我很温良喜欢和老傻子网蛆神人玩\n可以找我线下面基喵\n不礼貌的顺直小心了我的劳荣枝人格会按耐不住\n欢迎天使女孩互转互fo🥰我会很爱你\n#神人tv…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120336076401430528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzybW5aUAA2Zgy.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120336076397273088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzybW4a4AA4xDu.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1885,
+        "media_key": "3_2120336076405657601",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzybW6a0AEDerG.jpg",
+        "width": 1257
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047687133708599296",
+        "conversation_id": "2124082281686118659",
+        "created_at": "2026-11-21T10:07:34.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:07:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124082281686118659"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 138,
+              "start": 133,
+              "tag": "神人tv"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2120325720920739840",
+              "start": 3,
+              "username": "Kaneshiroiii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124082281686118659",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120336101995061249",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kaneshiroiii: 🔝\n我是kk🐰重生2号机\n本质是个爱o爱自伤的脑残就别和我计较了 \n爱我请投喂我TvT我想交房租\n我很温良喜欢和老傻子网蛆神人玩\n可以找我线下面基喵\n不礼貌的顺直小心了我的劳荣枝人格会按耐不住\n欢迎天使女孩互转互fo🥰我会很爱你\n#神人tv…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120336076401430528",
+            "3_2120336076397273088",
+            "3_2120336076405657601"
+          ]
+        },
+        "author_id": "2120325720920739840",
+        "conversation_id": "2120336101995061249",
+        "created_at": "2026-11-11T02:01:35.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T03:01:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120336101995061249"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 120,
+              "start": 115,
+              "tag": "神人tv"
+            },
+            {
+              "end": 126,
+              "start": 122,
+              "tag": "地雷系"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Uvmv2Mr4w4",
+              "end": 150,
+              "expanded_url": "https://x.com/Kaneshiroiii/status/2120336101995061249/photo/1",
+              "media_key": "3_2120336076401430528",
+              "start": 127,
+              "url": "https://t.co/Uvmv2Mr4w4"
+            },
+            {
+              "display_url": "pic.x.com/Uvmv2Mr4w4",
+              "end": 150,
+              "expanded_url": "https://x.com/Kaneshiroiii/status/2120336101995061249/photo/2",
+              "media_key": "3_2120336076397273088",
+              "start": 127,
+              "url": "https://t.co/Uvmv2Mr4w4"
+            },
+            {
+              "display_url": "pic.x.com/Uvmv2Mr4w4",
+              "end": 150,
+              "expanded_url": "https://x.com/Kaneshiroiii/status/2120336101995061249/photo/3",
+              "media_key": "3_2120336076405657601",
+              "start": 127,
+              "url": "https://t.co/Uvmv2Mr4w4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120336101995061249",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120336076401430528"
+          },
+          {
+            "media_key": "3_2120336076397273088"
+          },
+          {
+            "media_key": "3_2120336076405657601"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 5243,
+          "like_count": 32,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "🔝\n我是kk🐰重生2号机\n本质是个爱o爱自伤的脑残就别和我计较了 \n爱我请投喂我TvT我想交房租\n我很温良喜欢和老傻子网蛆神人玩\n可以找我线下面基喵\n不礼貌的顺直小心了我的劳荣枝人格会按耐不住\n欢迎天使女孩互转互fo🥰我会很爱你\n#神人tv  #地雷系 https://t.co/Uvmv2Mr4w4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2124082281686118659",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 963,
+          "following_count": 365,
+          "like_count": 3526,
+          "listed_count": 2,
+          "media_count": 446,
+          "tweet_count": 2729
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T01:21:00.000Z",
+        "description": "重生了寻回互fo中…\n🚪52/88/188/288/520\n懵逼的活着oder/地雷女\n喜欢我请打口支持喵",
+        "id": "2120325720920739840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124056180473594254",
+        "name": "天使2号机",
+        "pinned_tweet_id": "2120336101995061249",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120325720920739840/1794360452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120326303694102528/WPjb5a9f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 98,
+          "following_count": 62,
+          "like_count": 179,
+          "listed_count": 1,
+          "media_count": 11,
+          "tweet_count": 125
+        },
+        "url": "",
+        "username": "Kaneshiroiii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

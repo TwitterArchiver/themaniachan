@@ -1,0 +1,454 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120260982912270336",
+        "3_2120260994677256192",
+        "3_2120261026033848320",
+        "3_2120261046946725888"
+      ],
+      "media_source_tweet_id": [
+        "2120261075316904358",
+        "2120261075316904358",
+        "2120261075316904358",
+        "2120261075316904358"
+      ]
+    },
+    "author_id": "2047687133708599296",
+    "conversation_id": "2121455826800087195",
+    "created_at": "2026-11-14T04:10:58.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T05:10:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121455826800087195"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2120131599807459328",
+          "start": 3,
+          "username": "ATJILWGOYI"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/00yWDkV2k1",
+          "end": 98,
+          "expanded_url": "https://x.com/ATJILWGOYI/status/2120261075316904358/photo/1",
+          "media_key": "3_2120260982912270336",
+          "start": 75,
+          "url": "https://t.co/00yWDkV2k1"
+        },
+        {
+          "display_url": "pic.x.com/00yWDkV2k1",
+          "end": 98,
+          "expanded_url": "https://x.com/ATJILWGOYI/status/2120261075316904358/photo/2",
+          "media_key": "3_2120260994677256192",
+          "start": 75,
+          "url": "https://t.co/00yWDkV2k1"
+        },
+        {
+          "display_url": "pic.x.com/00yWDkV2k1",
+          "end": 98,
+          "expanded_url": "https://x.com/ATJILWGOYI/status/2120261075316904358/photo/3",
+          "media_key": "3_2120261026033848320",
+          "start": 75,
+          "url": "https://t.co/00yWDkV2k1"
+        },
+        {
+          "display_url": "pic.x.com/00yWDkV2k1",
+          "end": 98,
+          "expanded_url": "https://x.com/ATJILWGOYI/status/2120261075316904358/photo/4",
+          "media_key": "3_2120261046946725888",
+          "start": 75,
+          "url": "https://t.co/00yWDkV2k1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121455826800087195",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120260982912270336"
+      },
+      {
+        "media_key": "3_2120260994677256192"
+      },
+      {
+        "media_key": "3_2120261026033848320"
+      },
+      {
+        "media_key": "3_2120261046946725888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120261075316904358",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ATJILWGOYI: 我是歐姆蛋\n3.0因為發雪兔被馬斯克爆破 連爸爸活帳號一起炸 我真力竭了\n路過的可以點點轉發 助力尋回互關 \n愛你們 https://t.co/00yWDkV2k1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1346,
+        "media_key": "3_2120260982912270336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyuIV2bQAAhpka.jpg",
+        "width": 1077
+      },
+      {
+        "height": 3686,
+        "media_key": "3_2120260994677256192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyuJBrasAAlyft.jpg",
+        "width": 2458
+      },
+      {
+        "height": 3617,
+        "media_key": "3_2120261026033848320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyuK2faUAAV-wr.jpg",
+        "width": 1890
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2120261046946725888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyuMEZbgAA_anw.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120260982912270336",
+            "3_2120260994677256192",
+            "3_2120261026033848320",
+            "3_2120261046946725888"
+          ],
+          "media_source_tweet_id": [
+            "2120261075316904358",
+            "2120261075316904358",
+            "2120261075316904358",
+            "2120261075316904358"
+          ]
+        },
+        "author_id": "2047687133708599296",
+        "conversation_id": "2121455826800087195",
+        "created_at": "2026-11-14T04:10:58.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T05:10:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121455826800087195"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2120131599807459328",
+              "start": 3,
+              "username": "ATJILWGOYI"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/00yWDkV2k1",
+              "end": 98,
+              "expanded_url": "https://x.com/ATJILWGOYI/status/2120261075316904358/photo/1",
+              "media_key": "3_2120260982912270336",
+              "start": 75,
+              "url": "https://t.co/00yWDkV2k1"
+            },
+            {
+              "display_url": "pic.x.com/00yWDkV2k1",
+              "end": 98,
+              "expanded_url": "https://x.com/ATJILWGOYI/status/2120261075316904358/photo/2",
+              "media_key": "3_2120260994677256192",
+              "start": 75,
+              "url": "https://t.co/00yWDkV2k1"
+            },
+            {
+              "display_url": "pic.x.com/00yWDkV2k1",
+              "end": 98,
+              "expanded_url": "https://x.com/ATJILWGOYI/status/2120261075316904358/photo/3",
+              "media_key": "3_2120261026033848320",
+              "start": 75,
+              "url": "https://t.co/00yWDkV2k1"
+            },
+            {
+              "display_url": "pic.x.com/00yWDkV2k1",
+              "end": 98,
+              "expanded_url": "https://x.com/ATJILWGOYI/status/2120261075316904358/photo/4",
+              "media_key": "3_2120261046946725888",
+              "start": 75,
+              "url": "https://t.co/00yWDkV2k1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121455826800087195",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120260982912270336"
+          },
+          {
+            "media_key": "3_2120260994677256192"
+          },
+          {
+            "media_key": "3_2120261026033848320"
+          },
+          {
+            "media_key": "3_2120261046946725888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120261075316904358",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ATJILWGOYI: 我是歐姆蛋\n3.0因為發雪兔被馬斯克爆破 連爸爸活帳號一起炸 我真力竭了\n路過的可以點點轉發 助力尋回互關 \n愛你們 https://t.co/00yWDkV2k1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120260982912270336",
+            "3_2120260994677256192",
+            "3_2120261026033848320",
+            "3_2120261046946725888"
+          ]
+        },
+        "author_id": "2120131599807459328",
+        "conversation_id": "2120261075316904358",
+        "created_at": "2026-11-10T21:03:27.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T22:03:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120261075316904358"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/00yWDkV2k1",
+              "end": 82,
+              "expanded_url": "https://x.com/ATJILWGOYI/status/2120261075316904358/photo/1",
+              "media_key": "3_2120260982912270336",
+              "start": 59,
+              "url": "https://t.co/00yWDkV2k1"
+            },
+            {
+              "display_url": "pic.x.com/00yWDkV2k1",
+              "end": 82,
+              "expanded_url": "https://x.com/ATJILWGOYI/status/2120261075316904358/photo/2",
+              "media_key": "3_2120260994677256192",
+              "start": 59,
+              "url": "https://t.co/00yWDkV2k1"
+            },
+            {
+              "display_url": "pic.x.com/00yWDkV2k1",
+              "end": 82,
+              "expanded_url": "https://x.com/ATJILWGOYI/status/2120261075316904358/photo/3",
+              "media_key": "3_2120261026033848320",
+              "start": 59,
+              "url": "https://t.co/00yWDkV2k1"
+            },
+            {
+              "display_url": "pic.x.com/00yWDkV2k1",
+              "end": 82,
+              "expanded_url": "https://x.com/ATJILWGOYI/status/2120261075316904358/photo/4",
+              "media_key": "3_2120261046946725888",
+              "start": 59,
+              "url": "https://t.co/00yWDkV2k1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120261075316904358",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120260982912270336"
+          },
+          {
+            "media_key": "3_2120260994677256192"
+          },
+          {
+            "media_key": "3_2120261026033848320"
+          },
+          {
+            "media_key": "3_2120261046946725888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2976,
+          "like_count": 67,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "我是歐姆蛋\n3.0因為發雪兔被馬斯克爆破 連爸爸活帳號一起炸 我真力竭了\n路過的可以點點轉發 助力尋回互關 \n愛你們 https://t.co/00yWDkV2k1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2121455826800087195",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 932,
+          "following_count": 357,
+          "like_count": 3432,
+          "listed_count": 2,
+          "media_count": 432,
+          "tweet_count": 2640
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-10T12:36:17.000Z",
+        "description": "可以叫我歐姆 同成份會回fo\n精神病／煙酒／OD／紫餐／金屬／音遊／貓貓\n🈶️接爸爸活付費約\n提問箱：https://t.co/jLwv3cDgHN",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/omo09031",
+                "end": 74,
+                "expanded_url": "https://ngl.link/omo09031",
+                "start": 51,
+                "url": "https://t.co/jLwv3cDgHN"
+              }
+            ]
+          }
+        },
+        "id": "2120131599807459328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121417806155792881",
+        "name": "？（4.0）尋回互關中",
+        "pinned_tweet_id": "2120261075316904358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120131599807459328/1794345725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120212161763119104/DyVWMq6t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 323,
+          "like_count": 441,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 29
+        },
+        "url": "",
+        "username": "ATJILWGOYI",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

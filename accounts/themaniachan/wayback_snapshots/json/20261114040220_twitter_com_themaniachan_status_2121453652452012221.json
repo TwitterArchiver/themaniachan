@@ -1,0 +1,413 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2047687133708599296",
+    "conversation_id": "2121231915785318806",
+    "created_at": "2026-11-14T04:02:20.000Z",
+    "display_text_range": [
+      34,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T05:02:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121453652452012221"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1534344658033180672",
+          "start": 0,
+          "username": "_tom0e_x"
+        },
+        {
+          "end": 22,
+          "id": "1745016576854937600",
+          "start": 10,
+          "username": "xxx_lil_xxx"
+        },
+        {
+          "end": 33,
+          "id": "2082181614822735872",
+          "start": 23,
+          "username": "Hashi_988"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121453652452012221",
+    "in_reply_to_user_id": "1534344658033180672",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121231915785318806",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_tom0e_x @xxx_lil_xxx @Hashi_988 im No.3 OMG😭💗so glad to be there luv u🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2121231911628443648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAhL1LWEAA061Z.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047687133708599296",
+        "conversation_id": "2121231915785318806",
+        "created_at": "2026-11-14T04:02:20.000Z",
+        "display_text_range": [
+          34,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T05:02:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121453652452012221"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1534344658033180672",
+              "start": 0,
+              "username": "_tom0e_x"
+            },
+            {
+              "end": 22,
+              "id": "1745016576854937600",
+              "start": 10,
+              "username": "xxx_lil_xxx"
+            },
+            {
+              "end": 33,
+              "id": "2082181614822735872",
+              "start": 23,
+              "username": "Hashi_988"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121453652452012221",
+        "in_reply_to_user_id": "1534344658033180672",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121231915785318806",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_tom0e_x @xxx_lil_xxx @Hashi_988 im No.3 OMG😭💗so glad to be there luv u🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121231911628443648"
+          ]
+        },
+        "author_id": "1534344658033180672",
+        "conversation_id": "2121231915785318806",
+        "created_at": "2026-11-13T13:21:13.000Z",
+        "display_text_range": [
+          0,
+          188
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:21:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121231915785318806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 122,
+              "id": "1745016576854937600",
+              "start": 110,
+              "username": "xxx_lil_xxx"
+            },
+            {
+              "end": 135,
+              "id": "2082181614822735872",
+              "start": 125,
+              "username": "Hashi_988"
+            },
+            {
+              "end": 151,
+              "id": "2047687133708599296",
+              "start": 138,
+              "username": "themaniachan"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Free X (Twitter) circle generator. See the people you talk with most, who replies back and who your biggest fan is, drawn as a picture to share. No login.",
+              "display_url": "wishkit.io/x-circle",
+              "end": 188,
+              "expanded_url": "https://www.wishkit.io/x-circle",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2119613452448628737/3cKgsF03?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119613452448628737/3cKgsF03?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 165,
+              "status": 200,
+              "title": "X Circle Generator: See Who You Talk With Most on X | WishKit",
+              "unwound_url": "https://www.wishkit.io/x-circle",
+              "url": "https://t.co/TCILLmuUAp"
+            },
+            {
+              "display_url": "pic.x.com/khyAdv2y3j",
+              "end": 212,
+              "expanded_url": "https://x.com/_tom0e_x/status/2121231915785318806/photo/1",
+              "media_key": "3_2121231911628443648",
+              "start": 189,
+              "url": "https://t.co/khyAdv2y3j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121231915785318806",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121231911628443648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 181,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "これはとても可愛いです！最近自己傷害や過剰摂取をしないようにしているので、ここにあまり投稿していません love you guys 💓🫶🏾\n\nThe people I talk with most on here:\n🥇 @xxx_lil_xxx\n🥈 @Hashi_988\n🥉 @themaniachan\n\nMake yours: https://t.co/TCILLmuUAp https://t.co/khyAdv2y3j"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2121453652452012221",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 932,
+          "following_count": 357,
+          "like_count": 3426,
+          "listed_count": 2,
+          "media_count": 432,
+          "tweet_count": 2636
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-08T01:20:56.000Z",
+        "description": "私はサラ/ともえ黒人と日本人のハーフです♥︎\nNonbinary ✨ 統合失調効果障害| SH | BPD | 🚬✨EN / JP / CN / A 🟦 地雷",
+        "id": "1534344658033180672",
+        "is_identity_verified": false,
+        "location": "Somewhere In Nyc",
+        "most_recent_tweet_id": "2121395484535476392",
+        "name": "Sara 🖤/ともえ🩵",
+        "pinned_tweet_id": "2082287037265146250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1534344658033180672/1783093476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105456229849989120/K9Z9b_-t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 460,
+          "following_count": 274,
+          "like_count": 115156,
+          "listed_count": 3,
+          "media_count": 499,
+          "tweet_count": 3873
+        },
+        "url": "",
+        "username": "_tom0e_x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T09:36:20.000Z",
+        "description": "十字架と黒薔薇に囲まれて育ったので、ちょっぴり闇属性ですが…… なんでもありのメンタルサーバーは下記からどうぞ 大事@5r6vb",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 58,
+                "username": "5r6vb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/Z5gamH4MF",
+                "end": 23,
+                "expanded_url": "https://discord.gg/Z5gamH4MF",
+                "start": 0,
+                "url": "https://t.co/3cN7UC8sSy"
+              }
+            ]
+          }
+        },
+        "id": "1745016576854937600",
+        "is_identity_verified": false,
+        "location": "黒と紫に染まるﾃﾞｼﾞﾀﾙｶﾞｰﾙ 躁鬱/解離/ADHD静岡",
+        "most_recent_tweet_id": "2121164889335201839",
+        "name": "らぶめるとふぁん",
+        "pinned_tweet_id": "2102744639820496898",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745016576854937600/1790011650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094748423509667840/HPQXX0cc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 170,
+          "following_count": 117,
+          "like_count": 558,
+          "listed_count": 2,
+          "media_count": 60,
+          "tweet_count": 251
+        },
+        "url": "https://t.co/3cN7UC8sSy",
+        "username": "xxx_lil_xxx",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-28T19:11:27.000Z",
+        "description": "Never see me again\n→@breakcoreWTF 1k7fo已坠机",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "breakcoreWTF"
+              }
+            ]
+          }
+        },
+        "id": "2082181614822735872",
+        "is_identity_verified": false,
+        "location": "(:3っ )っ",
+        "most_recent_tweet_id": "2121279280223257019",
+        "name": "箸#二世",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082181614822735872/1788643934",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116948579411808256/XrPlIqki_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 375,
+          "following_count": 228,
+          "like_count": 12454,
+          "listed_count": 0,
+          "media_count": 141,
+          "tweet_count": 2462
+        },
+        "url": "",
+        "username": "Hashi_988",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

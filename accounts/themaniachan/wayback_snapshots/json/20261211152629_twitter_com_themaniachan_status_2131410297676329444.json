@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2047687133708599296",
+    "conversation_id": "2131253984736555194",
+    "created_at": "2026-12-11T15:26:29.000Z",
+    "display_text_range": [
+      16,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T16:26:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131410297676329444"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "461555773",
+          "start": 0,
+          "username": "MikanTsumiki99"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131410297676329444",
+    "in_reply_to_user_id": "461555773",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131310353560805392",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MikanTsumiki99 馋馋..."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047687133708599296",
+        "conversation_id": "2131253984736555194",
+        "created_at": "2026-12-11T15:26:29.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T16:26:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131410297676329444"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "461555773",
+              "start": 0,
+              "username": "MikanTsumiki99"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131410297676329444",
+        "in_reply_to_user_id": "461555773",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131310353560805392",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MikanTsumiki99 馋馋..."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "461555773",
+        "conversation_id": "2131253984736555194",
+        "created_at": "2026-12-11T08:49:20.000Z",
+        "display_text_range": [
+          14,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T09:49:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131310353560805392"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2047687133708599296",
+              "start": 0,
+              "username": "themaniachan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131310353560805392",
+        "in_reply_to_user_id": "2047687133708599296",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 56,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131253984736555194",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@themaniachan mxpr www，算是很新型的解离剂了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2131410297676329444",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 990,
+          "following_count": 373,
+          "like_count": 3703,
+          "listed_count": 3,
+          "media_count": 469,
+          "tweet_count": 2866
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-01-11T22:52:41.000Z",
+        "description": "一个一般路过\n出售冷门rc新型rc‍🩹\nhttps://t.co/TLfYTXFSVB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+kgmev3ELKWEzY…",
+                "end": 43,
+                "expanded_url": "https://t.me/+kgmev3ELKWEzYTMx",
+                "start": 20,
+                "url": "https://t.co/TLfYTXFSVB"
+              }
+            ]
+          }
+        },
+        "id": "461555773",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131402167063810522",
+        "name": "罪木实验室",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/461555773/1796900534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130949160673464320/z5-58WD6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 26,
+          "like_count": 50,
+          "listed_count": 1,
+          "media_count": 4,
+          "tweet_count": 59
+        },
+        "url": "",
+        "username": "MikanTsumiki99",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

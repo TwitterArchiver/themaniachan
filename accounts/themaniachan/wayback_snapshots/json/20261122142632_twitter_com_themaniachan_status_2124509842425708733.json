@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2047687133708599296",
+    "conversation_id": "2124509842425708733",
+    "created_at": "2026-11-22T14:26:32.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T15:26:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124509842425708733"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1607478527233822722",
+          "start": 3,
+          "username": "belikebei"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124509842425708733",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20646
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124082712394997812",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @belikebei: mi parte favorita de la biblia es cuando jesús, en vez de decirles a las mujeres que se vistan con modestia y se cubran, les…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047687133708599296",
+        "conversation_id": "2124509842425708733",
+        "created_at": "2026-11-22T14:26:32.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:26:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124509842425708733"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1607478527233822722",
+              "start": 3,
+              "username": "belikebei"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124509842425708733",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20646
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124082712394997812",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @belikebei: mi parte favorita de la biblia es cuando jesús, en vez de decirles a las mujeres que se vistan con modestia y se cubran, les…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1607478527233822722",
+        "conversation_id": "2124082712394997812",
+        "created_at": "2026-11-21T10:09:16.000Z",
+        "display_text_range": [
+          0,
+          195
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:09:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124082712394997812"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124082712394997812",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7143,
+          "impression_count": 1744712,
+          "like_count": 149915,
+          "quote_count": 393,
+          "reply_count": 461,
+          "retweet_count": 20646
+        },
+        "reply_settings": "everyone",
+        "text": "mi parte favorita de la biblia es cuando jesús, en vez de decirles a las mujeres que se vistan con modestia y se cubran, les dice a los hombres que se arranquen los ojos si no pueden controlarse."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2124509842425708733",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 970,
+          "following_count": 369,
+          "like_count": 3588,
+          "listed_count": 2,
+          "media_count": 450,
+          "tweet_count": 2766
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-26T20:48:53.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/belikebeiii",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/belikebeiii",
+                "start": 0,
+                "url": "https://t.co/cLT3EF0FmC"
+              }
+            ]
+          }
+        },
+        "id": "1607478527233822722",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124085400633545007",
+        "name": "belike",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112226100180918272/X6Km1ETu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26331,
+          "following_count": 53,
+          "like_count": 7463,
+          "listed_count": 16,
+          "media_count": 4066,
+          "tweet_count": 8758
+        },
+        "url": "https://t.co/cLT3EF0FmC",
+        "username": "belikebei",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

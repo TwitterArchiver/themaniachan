@@ -1,0 +1,395 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109426606515085312",
+        "3_2109426606506655745",
+        "3_2109426606502477824"
+      ],
+      "media_source_tweet_id": [
+        "2109426636550451616",
+        "2109426636550451616",
+        "2109426636550451616"
+      ]
+    },
+    "author_id": "2047687133708599296",
+    "conversation_id": "2109664480674316693",
+    "created_at": "2026-10-12T15:16:22.000Z",
+    "display_text_range": [
+      0,
+      133
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T16:16:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109664480674316693"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1830213377052037120",
+          "start": 3,
+          "username": "jiu_yokki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wcV27LNY0d",
+          "end": 133,
+          "expanded_url": "https://x.com/jiu_yokki/status/2109426636550451616/photo/1",
+          "media_key": "3_2109426606515085312",
+          "start": 110,
+          "url": "https://t.co/wcV27LNY0d"
+        },
+        {
+          "display_url": "pic.x.com/wcV27LNY0d",
+          "end": 133,
+          "expanded_url": "https://x.com/jiu_yokki/status/2109426636550451616/photo/1",
+          "media_key": "3_2109426606506655745",
+          "start": 110,
+          "url": "https://t.co/wcV27LNY0d"
+        },
+        {
+          "display_url": "pic.x.com/wcV27LNY0d",
+          "end": 133,
+          "expanded_url": "https://x.com/jiu_yokki/status/2109426636550451616/photo/1",
+          "media_key": "3_2109426606502477824",
+          "start": 110,
+          "url": "https://t.co/wcV27LNY0d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109664480674316693",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109426606515085312"
+      },
+      {
+        "media_key": "3_2109426606506655745"
+      },
+      {
+        "media_key": "3_2109426606502477824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109426636550451616",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jiu_yokki: 是小玖的自介(｡ì _ í｡)\n诞生日10.29｜躁郁｜精分｜jiraikei\n我有精神病不要惹我 心情不好爱骂街\n长相取决于当天手感\n糖糖全肯定bot\n求转发( ´▽｀)\n持续更新中…！ https://t.co/wcV27LNY0d"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109426606515085312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUYwUokW4AA6WFL.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109426606506655745",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUYwUoiWQAEllgb.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109426606502477824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUYwUohWgAAYXez.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109426606515085312",
+            "3_2109426606506655745",
+            "3_2109426606502477824"
+          ],
+          "media_source_tweet_id": [
+            "2109426636550451616",
+            "2109426636550451616",
+            "2109426636550451616"
+          ]
+        },
+        "author_id": "2047687133708599296",
+        "conversation_id": "2109664480674316693",
+        "created_at": "2026-10-12T15:16:22.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T16:16:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109664480674316693"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1830213377052037120",
+              "start": 3,
+              "username": "jiu_yokki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wcV27LNY0d",
+              "end": 133,
+              "expanded_url": "https://x.com/jiu_yokki/status/2109426636550451616/photo/1",
+              "media_key": "3_2109426606515085312",
+              "start": 110,
+              "url": "https://t.co/wcV27LNY0d"
+            },
+            {
+              "display_url": "pic.x.com/wcV27LNY0d",
+              "end": 133,
+              "expanded_url": "https://x.com/jiu_yokki/status/2109426636550451616/photo/1",
+              "media_key": "3_2109426606506655745",
+              "start": 110,
+              "url": "https://t.co/wcV27LNY0d"
+            },
+            {
+              "display_url": "pic.x.com/wcV27LNY0d",
+              "end": 133,
+              "expanded_url": "https://x.com/jiu_yokki/status/2109426636550451616/photo/1",
+              "media_key": "3_2109426606502477824",
+              "start": 110,
+              "url": "https://t.co/wcV27LNY0d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109664480674316693",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109426606515085312"
+          },
+          {
+            "media_key": "3_2109426606506655745"
+          },
+          {
+            "media_key": "3_2109426606502477824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109426636550451616",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jiu_yokki: 是小玖的自介(｡ì _ í｡)\n诞生日10.29｜躁郁｜精分｜jiraikei\n我有精神病不要惹我 心情不好爱骂街\n长相取决于当天手感\n糖糖全肯定bot\n求转发( ´▽｀)\n持续更新中…！ https://t.co/wcV27LNY0d"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109426606515085312",
+            "3_2109426606506655745",
+            "3_2109426606502477824"
+          ]
+        },
+        "author_id": "1830213377052037120",
+        "conversation_id": "2109426636550451616",
+        "created_at": "2026-10-11T23:31:16.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T00:31:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109426636550451616"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wcV27LNY0d",
+              "end": 118,
+              "expanded_url": "https://x.com/jiu_yokki/status/2109426636550451616/photo/1",
+              "media_key": "3_2109426606515085312",
+              "start": 95,
+              "url": "https://t.co/wcV27LNY0d"
+            },
+            {
+              "display_url": "pic.x.com/wcV27LNY0d",
+              "end": 118,
+              "expanded_url": "https://x.com/jiu_yokki/status/2109426636550451616/photo/1",
+              "media_key": "3_2109426606506655745",
+              "start": 95,
+              "url": "https://t.co/wcV27LNY0d"
+            },
+            {
+              "display_url": "pic.x.com/wcV27LNY0d",
+              "end": 118,
+              "expanded_url": "https://x.com/jiu_yokki/status/2109426636550451616/photo/1",
+              "media_key": "3_2109426606502477824",
+              "start": 95,
+              "url": "https://t.co/wcV27LNY0d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109426636550451616",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109426606515085312"
+          },
+          {
+            "media_key": "3_2109426606506655745"
+          },
+          {
+            "media_key": "3_2109426606502477824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3777,
+          "like_count": 65,
+          "quote_count": 1,
+          "reply_count": 11,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "是小玖的自介(｡ì _ í｡)\n诞生日10.29｜躁郁｜精分｜jiraikei\n我有精神病不要惹我 心情不好爱骂街\n长相取决于当天手感\n糖糖全肯定bot\n求转发( ´▽｀)\n持续更新中…！ https://t.co/wcV27LNY0d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2109664480674316693",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 346,
+          "like_count": 3021,
+          "listed_count": 0,
+          "media_count": 387,
+          "tweet_count": 2341
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-01T11:57:39.000Z",
+        "description": "叫我小玖就好｜精分｜躁郁\ndm欢迎 互关直fo看成分回",
+        "id": "1830213377052037120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109648291550134324",
+        "name": "Namida",
+        "pinned_tweet_id": "2109426636550451616",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1830213377052037120/1785736374",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109292207249281024/WcpMihSm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 296,
+          "like_count": 3086,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 948
+        },
+        "url": "",
+        "username": "jiu_yokki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

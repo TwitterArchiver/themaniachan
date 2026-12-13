@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2047687133708599296",
+    "conversation_id": "2114020200534450358",
+    "created_at": "2026-10-24T16:51:10.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T17:51:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114036992011051370"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1834271753696157696",
+          "start": 0,
+          "username": "Roccia0315"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114036992011051370",
+    "in_reply_to_user_id": "1834271753696157696",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114030267904250015",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Roccia0315 wada完全就是神！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047687133708599296",
+        "conversation_id": "2114020200534450358",
+        "created_at": "2026-10-24T16:51:10.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T17:51:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114036992011051370"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1834271753696157696",
+              "start": 0,
+              "username": "Roccia0315"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114036992011051370",
+        "in_reply_to_user_id": "1834271753696157696",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114030267904250015",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Roccia0315 wada完全就是神！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1834271753696157696",
+        "conversation_id": "2114020200534450358",
+        "created_at": "2026-10-24T16:24:27.000Z",
+        "display_text_range": [
+          14,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T17:24:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114030267904250015"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2047687133708599296",
+              "start": 0,
+              "username": "themaniachan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114030267904250015",
+        "in_reply_to_user_id": "2047687133708599296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114020200534450358",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@themaniachan wada老师简直是神……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2114036992011051370",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 348,
+          "like_count": 3222,
+          "listed_count": 0,
+          "media_count": 410,
+          "tweet_count": 2467
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-12T16:44:20.000Z",
+        "description": "男的，无🚪无👗，纯私人号\n有点弥赛亚情结，可以来找我聊天交朋友。不过私信bot太多了，看见了就会回\nS/dom，所有人立刻发扔子给我看\n聊天可以私信加vx\n匿名提问↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/roccia595022/p…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/roccia595022/pix",
+                "start": 0,
+                "url": "https://t.co/FFZsVCKw2K"
+              }
+            ]
+          }
+        },
+        "id": "1834271753696157696",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2114035471286427755",
+        "name": "洛可可",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1834271753696157696/1788892769",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094005246905479168/8xW_4Lct_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 52,
+          "following_count": 917,
+          "like_count": 1007,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 1264
+        },
+        "url": "https://t.co/FFZsVCKw2K",
+        "username": "Roccia0315",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

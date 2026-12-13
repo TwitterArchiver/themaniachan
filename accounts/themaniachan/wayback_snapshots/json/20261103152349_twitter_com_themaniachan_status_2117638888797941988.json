@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2047687133708599296",
+    "conversation_id": "2117638888797941988",
+    "created_at": "2026-11-03T15:23:49.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T16:23:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117638888797941988"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1566458193815150592",
+          "start": 3,
+          "username": "heych0i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117638888797941988",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20102
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117133158575694079",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @heych0i: 죽기직전에 생옥수수나 존나 삼켜야겠다 화장하고나서 가족들 팝콘파티하게"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047687133708599296",
+        "conversation_id": "2117638888797941988",
+        "created_at": "2026-11-03T15:23:49.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T16:23:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117638888797941988"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1566458193815150592",
+              "start": 3,
+              "username": "heych0i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117638888797941988",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20102
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117133158575694079",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @heych0i: 죽기직전에 생옥수수나 존나 삼켜야겠다 화장하고나서 가족들 팝콘파티하게"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1566458193815150592",
+        "conversation_id": "2117133158575694079",
+        "created_at": "2026-11-02T05:54:14.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:54:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117133158575694079"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117133158575694079",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3049,
+          "impression_count": 2079548,
+          "like_count": 59115,
+          "quote_count": 1746,
+          "reply_count": 156,
+          "retweet_count": 20102
+        },
+        "reply_settings": "everyone",
+        "text": "죽기직전에 생옥수수나 존나 삼켜야겠다 화장하고나서 가족들 팝콘파티하게"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2117638888797941988",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 884,
+          "following_count": 351,
+          "like_count": 3282,
+          "listed_count": 0,
+          "media_count": 418,
+          "tweet_count": 2520
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-04T16:08:37.000Z",
+        "description": "나 아직 처잔다. 도와줘!",
+        "id": "1566458193815150592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117133158575694079",
+        "name": "봉이",
+        "pinned_tweet_id": "2113909366139285606",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1566458193815150592/1789834408",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100928914789203968/oE-3gm19_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53,
+          "following_count": 23,
+          "like_count": 907,
+          "listed_count": 1,
+          "media_count": 6,
+          "tweet_count": 187
+        },
+        "url": "",
+        "username": "heych0i",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

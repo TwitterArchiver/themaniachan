@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2047687133708599296",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2119739884583719288",
+    "created_at": "2026-11-09T10:32:26.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T11:32:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119739884583719288"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2071924874163912704",
+          "start": 3,
+          "username": "AIAIFOREVER"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119739884583719288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119660805633564784",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AIAIFOREVER: 这里是小艾\n01/01/2010，ip上海，欢迎互fo互转\n\n餐券负能嗑药割割\n\nBangdream/lovelive/赛马娘\n辱追nsy奇迹紫梦想紫\n偶尔出点cos\n现地佬甩手蛆辱追如何才能认识你们\n\n欧美剧电影美漫音乐剧啥都沾点，经典剧↑↑…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119660700981514240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqMLVZb0AA4gOq.jpg",
+        "width": 1535
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119660700994031616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqMLVca0AA9392.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2119660700981460993",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqMLVZbAAEITEi.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047687133708599296",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2119739884583719288",
+        "created_at": "2026-11-09T10:32:26.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T11:32:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119739884583719288"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2071924874163912704",
+              "start": 3,
+              "username": "AIAIFOREVER"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119739884583719288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119660805633564784",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AIAIFOREVER: 这里是小艾\n01/01/2010，ip上海，欢迎互fo互转\n\n餐券负能嗑药割割\n\nBangdream/lovelive/赛马娘\n辱追nsy奇迹紫梦想紫\n偶尔出点cos\n现地佬甩手蛆辱追如何才能认识你们\n\n欧美剧电影美漫音乐剧啥都沾点，经典剧↑↑…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119660700981514240",
+            "3_2119660700994031616",
+            "3_2119660700981460993"
+          ]
+        },
+        "author_id": "2071924874163912704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2119660805633564784",
+        "created_at": "2026-11-09T05:18:12.000Z",
+        "display_text_range": [
+          0,
+          166
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T06:18:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119660805633564784"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4nlDu52ftm",
+              "end": 190,
+              "expanded_url": "https://x.com/AIAIFOREVER/status/2119660805633564784/photo/1",
+              "media_key": "3_2119660700981514240",
+              "start": 167,
+              "url": "https://t.co/4nlDu52ftm"
+            },
+            {
+              "display_url": "pic.x.com/4nlDu52ftm",
+              "end": 190,
+              "expanded_url": "https://x.com/AIAIFOREVER/status/2119660805633564784/photo/1",
+              "media_key": "3_2119660700994031616",
+              "start": 167,
+              "url": "https://t.co/4nlDu52ftm"
+            },
+            {
+              "display_url": "pic.x.com/4nlDu52ftm",
+              "end": 190,
+              "expanded_url": "https://x.com/AIAIFOREVER/status/2119660805633564784/photo/1",
+              "media_key": "3_2119660700981460993",
+              "start": 167,
+              "url": "https://t.co/4nlDu52ftm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119660805633564784",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119660700981514240"
+          },
+          {
+            "media_key": "3_2119660700994031616"
+          },
+          {
+            "media_key": "3_2119660700981460993"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 737,
+          "like_count": 48,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "这里是小艾\n01/01/2010，ip上海，欢迎互fo互转\n\n餐券负能嗑药割割\n\nBangdream/lovelive/赛马娘\n辱追nsy奇迹紫梦想紫\n偶尔出点cos\n现地佬甩手蛆辱追如何才能认识你们\n\n欧美剧电影美漫音乐剧啥都沾点，经典剧↑↑\nMorty公嬷一体机\n\n已放弃硬摇和激金，变成土逼\n\n不熟的人想找我说话/加墙内请过门 https://t.co/4nlDu52ftm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2119739884583719288",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 896,
+          "following_count": 353,
+          "like_count": 3323,
+          "listed_count": 0,
+          "media_count": 424,
+          "tweet_count": 2568
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119687454785695943",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 522,
+          "following_count": 449,
+          "like_count": 12288,
+          "listed_count": 0,
+          "media_count": 126,
+          "tweet_count": 2760
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

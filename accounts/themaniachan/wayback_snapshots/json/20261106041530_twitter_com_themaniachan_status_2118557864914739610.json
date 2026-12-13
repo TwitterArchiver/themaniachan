@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2047687133708599296",
+    "conversation_id": "2118557864914739610",
+    "created_at": "2026-11-06T04:15:30.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T05:15:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118557864914739610"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2092680299796905984",
+          "start": 3,
+          "username": "xiaozhi_0801"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118557864914739610",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118179557354385758",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiaozhi_0801: ＝†新自介†＝\n可以叫我小滞！07 lesb 顺女友跨\n💊吃药药中  歌手\n🐱我的小猫叫咪咪，我很爱它～\n业务：日常闲聊 / 树洞倾诉 / 互fo互转\n爱玩鹰角网络的游戏，爱听国摇，电吉他学习中\n喜欢给好朋友画画，精力忽高忽低请见谅！\n请和我…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2118179525653929984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVJDlUboAAvr2y.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2118179538421358593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVJEU4bIAECTOZ.jpg",
+        "width": 2303
+      },
+      {
+        "height": 1784,
+        "media_key": "3_2118179548915519488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVJE7-bUAAyKr8.jpg",
+        "width": 2044
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047687133708599296",
+        "conversation_id": "2118557864914739610",
+        "created_at": "2026-11-06T04:15:30.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T05:15:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118557864914739610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2092680299796905984",
+              "start": 3,
+              "username": "xiaozhi_0801"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118557864914739610",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118179557354385758",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiaozhi_0801: ＝†新自介†＝\n可以叫我小滞！07 lesb 顺女友跨\n💊吃药药中  歌手\n🐱我的小猫叫咪咪，我很爱它～\n业务：日常闲聊 / 树洞倾诉 / 互fo互转\n爱玩鹰角网络的游戏，爱听国摇，电吉他学习中\n喜欢给好朋友画画，精力忽高忽低请见谅！\n请和我…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118179525653929984",
+            "3_2118179538421358593",
+            "3_2118179548915519488"
+          ]
+        },
+        "author_id": "2092680299796905984",
+        "conversation_id": "2118179557354385758",
+        "created_at": "2026-11-05T03:12:15.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T04:12:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118179557354385758"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RHbG7C07Lb",
+              "end": 176,
+              "expanded_url": "https://x.com/xiaozhi_0801/status/2118179557354385758/photo/1",
+              "media_key": "3_2118179525653929984",
+              "start": 153,
+              "url": "https://t.co/RHbG7C07Lb"
+            },
+            {
+              "display_url": "pic.x.com/RHbG7C07Lb",
+              "end": 176,
+              "expanded_url": "https://x.com/xiaozhi_0801/status/2118179557354385758/photo/1",
+              "media_key": "3_2118179538421358593",
+              "start": 153,
+              "url": "https://t.co/RHbG7C07Lb"
+            },
+            {
+              "display_url": "pic.x.com/RHbG7C07Lb",
+              "end": 176,
+              "expanded_url": "https://x.com/xiaozhi_0801/status/2118179557354385758/photo/1",
+              "media_key": "3_2118179548915519488",
+              "start": 153,
+              "url": "https://t.co/RHbG7C07Lb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118179557354385758",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118179525653929984"
+          },
+          {
+            "media_key": "3_2118179538421358593"
+          },
+          {
+            "media_key": "3_2118179548915519488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1612,
+          "like_count": 59,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "＝†新自介†＝\n可以叫我小滞！07 lesb 顺女友跨\n💊吃药药中  歌手\n🐱我的小猫叫咪咪，我很爱它～\n业务：日常闲聊 / 树洞倾诉 / 互fo互转\n爱玩鹰角网络的游戏，爱听国摇，电吉他学习中\n喜欢给好朋友画画，精力忽高忽低请见谅！\n请和我玩呀，我很好说话的👁〰️👁\n请资助小滞！！各种东西都好贵哇…… https://t.co/RHbG7C07Lb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2118557864914739610",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 888,
+          "following_count": 352,
+          "like_count": 3299,
+          "listed_count": 0,
+          "media_count": 420,
+          "tweet_count": 2533
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T18:29:22.000Z",
+        "description": "只是一個善良的人呀。\n互fo互轉請大膽私信…長期開放閑聊模塊\n防炸：@89_ZzzHhhIii_64\ntg：https://t.co/aenFptp7hm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 34,
+                "username": "89_ZzzHhhIii_64"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiaozhi_0801",
+                "end": 77,
+                "expanded_url": "https://t.me/xiaozhi_0801",
+                "start": 54,
+                "url": "https://t.co/aenFptp7hm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zhi68399/bit",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zhi68399/bit",
+                "start": 0,
+                "url": "https://t.co/eJ9W79m8Ac"
+              }
+            ]
+          }
+        },
+        "id": "2092680299796905984",
+        "is_identity_verified": false,
+        "location": "牆內聯繫請過🚪5.2",
+        "most_recent_tweet_id": "2118555821995127061",
+        "name": "滯⁶",
+        "pinned_tweet_id": "2118179557354385758",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092680299796905984/1787769409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092680953135276032/KdZz1L4l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 479,
+          "following_count": 246,
+          "like_count": 1836,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 1374
+        },
+        "url": "https://t.co/eJ9W79m8Ac",
+        "username": "xiaozhi_0801",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

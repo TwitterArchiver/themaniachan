@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110738967494877184"
+      ],
+      "media_source_tweet_id": [
+        "2110739074743173327"
+      ]
+    },
+    "author_id": "2047687133708599296",
+    "conversation_id": "2111141255250116734",
+    "created_at": "2026-10-16T17:04:33.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T18:04:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111141255250116734"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "324391547",
+          "start": 3,
+          "username": "avogado6"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FiX2ho4q2p",
+          "end": 45,
+          "expanded_url": "https://x.com/avogado6/status/2110739074743173327/photo/1",
+          "media_key": "3_2110738967494877184",
+          "start": 22,
+          "url": "https://t.co/FiX2ho4q2p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111141255250116734",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2110738967494877184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6446
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110739074743173327",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @avogado6: 元気になってね https://t.co/FiX2ho4q2p"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2110738967494877184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrZ6GMbYAAE-8E.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110738967494877184"
+          ],
+          "media_source_tweet_id": [
+            "2110739074743173327"
+          ]
+        },
+        "author_id": "2047687133708599296",
+        "conversation_id": "2111141255250116734",
+        "created_at": "2026-10-16T17:04:33.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T18:04:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111141255250116734"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "324391547",
+              "start": 3,
+              "username": "avogado6"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FiX2ho4q2p",
+              "end": 45,
+              "expanded_url": "https://x.com/avogado6/status/2110739074743173327/photo/1",
+              "media_key": "3_2110738967494877184",
+              "start": 22,
+              "url": "https://t.co/FiX2ho4q2p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111141255250116734",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2110738967494877184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6446
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110739074743173327",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @avogado6: 元気になってね https://t.co/FiX2ho4q2p"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110738967494877184"
+          ]
+        },
+        "author_id": "324391547",
+        "conversation_id": "2110739074743173327",
+        "created_at": "2026-10-15T14:26:25.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T15:26:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110739074743173327"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FiX2ho4q2p",
+              "end": 31,
+              "expanded_url": "https://x.com/avogado6/status/2110739074743173327/photo/1",
+              "media_key": "3_2110738967494877184",
+              "start": 8,
+              "url": "https://t.co/FiX2ho4q2p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110739074743173327",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2110738967494877184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4979,
+          "impression_count": 1267246,
+          "like_count": 128178,
+          "quote_count": 64,
+          "reply_count": 35,
+          "retweet_count": 6446
+        },
+        "reply_settings": "everyone",
+        "text": "元気になってね https://t.co/FiX2ho4q2p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2111141255250116734",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 347,
+          "like_count": 3093,
+          "listed_count": 0,
+          "media_count": 395,
+          "tweet_count": 2385
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-06-26T14:46:50.000Z",
+        "description": "化学が好きな一般人です。映像作品とか創ってます。https://t.co/lMOTGT5AX4",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "nicovideo.jp/mylist/28725264",
+                "end": 47,
+                "expanded_url": "http://nicovideo.jp/mylist/28725264",
+                "start": 24,
+                "url": "https://t.co/lMOTGT5AX4"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "avogado6.com",
+                "end": 23,
+                "expanded_url": "https://www.avogado6.com/",
+                "start": 0,
+                "url": "https://t.co/C6ykDstxlb"
+              }
+            ]
+          }
+        },
+        "id": "324391547",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111098795777990705",
+        "name": "アボガド6",
+        "pinned_tweet_id": "2046566686254637230",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/324391547/1565457168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/982977860804554753/2TGsjSo3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2418898,
+          "following_count": 22,
+          "like_count": 35,
+          "listed_count": 8761,
+          "media_count": 3831,
+          "tweet_count": 4587
+        },
+        "url": "https://t.co/C6ykDstxlb",
+        "username": "avogado6",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

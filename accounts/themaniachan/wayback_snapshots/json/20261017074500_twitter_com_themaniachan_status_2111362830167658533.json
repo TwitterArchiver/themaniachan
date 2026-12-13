@@ -1,0 +1,412 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111099907859787776"
+      ],
+      "media_source_tweet_id": [
+        "2111099921923199034"
+      ]
+    },
+    "author_id": "2047687133708599296",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1404838450520465412",
+          "name": "Danganronpa"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1404838450520465412",
+          "name": "Danganronpa"
+        }
+      }
+    ],
+    "conversation_id": "2111362830167658533",
+    "created_at": "2026-10-17T07:45:00.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T08:45:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111362830167658533"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "29520444",
+          "start": 3,
+          "username": "mahou_aki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/O9x6WE0TC8",
+          "end": 113,
+          "expanded_url": "https://x.com/mahou_aki/status/2111099921923199034/photo/1",
+          "media_key": "3_2111099907859787776",
+          "start": 90,
+          "url": "https://t.co/O9x6WE0TC8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111362830167658533",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2111099907859787776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5888
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111099921923199034",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mahou_aki: Então... fui tonalizar meu cabelo e parece que matei alguém em danganronpa https://t.co/O9x6WE0TC8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4080,
+        "media_key": "3_2111099907859787776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUwiLl1XsAA0z5m.jpg",
+        "width": 2296
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111099907859787776"
+          ],
+          "media_source_tweet_id": [
+            "2111099921923199034"
+          ]
+        },
+        "author_id": "2047687133708599296",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1404838450520465412",
+              "name": "Danganronpa"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1404838450520465412",
+              "name": "Danganronpa"
+            }
+          }
+        ],
+        "conversation_id": "2111362830167658533",
+        "created_at": "2026-10-17T07:45:00.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:45:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111362830167658533"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "29520444",
+              "start": 3,
+              "username": "mahou_aki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/O9x6WE0TC8",
+              "end": 113,
+              "expanded_url": "https://x.com/mahou_aki/status/2111099921923199034/photo/1",
+              "media_key": "3_2111099907859787776",
+              "start": 90,
+              "url": "https://t.co/O9x6WE0TC8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111362830167658533",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2111099907859787776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5888
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111099921923199034",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mahou_aki: Então... fui tonalizar meu cabelo e parece que matei alguém em danganronpa https://t.co/O9x6WE0TC8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111099907859787776"
+          ]
+        },
+        "author_id": "29520444",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1404838450520465412",
+              "name": "Danganronpa"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1404838450520465412",
+              "name": "Danganronpa"
+            }
+          }
+        ],
+        "conversation_id": "2111099921923199034",
+        "created_at": "2026-10-16T14:20:18.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T15:20:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111099921923199034"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/O9x6WE0TC8",
+              "end": 98,
+              "expanded_url": "https://x.com/mahou_aki/status/2111099921923199034/photo/1",
+              "media_key": "3_2111099907859787776",
+              "start": 75,
+              "url": "https://t.co/O9x6WE0TC8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111099921923199034",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2111099907859787776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1343,
+          "impression_count": 346124,
+          "like_count": 45426,
+          "quote_count": 163,
+          "reply_count": 108,
+          "retweet_count": 5888
+        },
+        "reply_settings": "everyone",
+        "text": "Então... fui tonalizar meu cabelo e parece que matei alguém em danganronpa https://t.co/O9x6WE0TC8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2111362830167658533",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 347,
+          "like_count": 3103,
+          "listed_count": 0,
+          "media_count": 395,
+          "tweet_count": 2393
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-04-07T19:24:43.000Z",
+        "description": "Cheerleader que as vezes joga uns jogo, as vezes faz uns cosplay.\n🇧🇷🏳️‍🌈🐙🦄",
+        "id": "29520444",
+        "is_identity_verified": false,
+        "location": "Curitiba-PR",
+        "most_recent_tweet_id": "2111227921687794013",
+        "name": "magical girl Aki",
+        "pinned_tweet_id": "1929957287726084605",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/29520444/1739236855",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059755055247417345/HVWe3hmb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 87,
+          "like_count": 46434,
+          "listed_count": 2,
+          "media_count": 2093,
+          "tweet_count": 21284
+        },
+        "url": "",
+        "username": "mahou_aki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

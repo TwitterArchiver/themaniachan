@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2047687133708599296",
+    "conversation_id": "2119634598649049249",
+    "created_at": "2026-11-09T18:21:37.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T19:21:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119857962013651330"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1782645819965046784",
+          "start": 0,
+          "username": "MyBelovedOvO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119857962013651330",
+    "in_reply_to_user_id": "1782645819965046784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119634598649049249",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MyBelovedOvO 欧迪！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 642,
+        "media_key": "3_2119634591325782016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWp0bjWagAA3WJ_.jpg",
+        "width": 1236
+      },
+      {
+        "height": 604,
+        "media_key": "3_2119634591334199296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWp0bjYa8AABz7M.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047687133708599296",
+        "conversation_id": "2119634598649049249",
+        "created_at": "2026-11-09T18:21:37.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T19:21:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119857962013651330"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1782645819965046784",
+              "start": 0,
+              "username": "MyBelovedOvO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119857962013651330",
+        "in_reply_to_user_id": "1782645819965046784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119634598649049249",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MyBelovedOvO 欧迪！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119634591325782016",
+            "3_2119634591334199296"
+          ]
+        },
+        "author_id": "1782645819965046784",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119634598649049249",
+        "created_at": "2026-11-09T03:34:03.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T04:34:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119634598649049249"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5Nsf33vOqJ",
+              "end": 23,
+              "expanded_url": "https://x.com/MyBelovedOvO/status/2119634598649049249/photo/1",
+              "media_key": "3_2119634591325782016",
+              "start": 0,
+              "url": "https://t.co/5Nsf33vOqJ"
+            },
+            {
+              "display_url": "pic.x.com/5Nsf33vOqJ",
+              "end": 23,
+              "expanded_url": "https://x.com/MyBelovedOvO/status/2119634598649049249/photo/1",
+              "media_key": "3_2119634591334199296",
+              "start": 0,
+              "url": "https://t.co/5Nsf33vOqJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119634598649049249",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2119634591325782016"
+          },
+          {
+            "media_key": "3_2119634591334199296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 213,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/5Nsf33vOqJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2119857962013651330",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 897,
+          "following_count": 353,
+          "like_count": 3333,
+          "listed_count": 0,
+          "media_count": 424,
+          "tweet_count": 2575
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-23T05:41:10.000Z",
+        "description": "请君自便｜身份&坐标HK🇭🇰｜出厂日期2008.10.18｜精神疾病确认｜💊\n没有也不会有门槛｜请和我交朋友！求求你了！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link",
+                "end": 23,
+                "expanded_url": "https://ngl.link/",
+                "start": 0,
+                "url": "https://t.co/I4IHFhQo8j"
+              }
+            ]
+          }
+        },
+        "id": "1782645819965046784",
+        "is_identity_verified": false,
+        "location": "Causeway Bay, Hong Kong",
+        "most_recent_tweet_id": "2119811990441099359",
+        "name": "如同流星飞越山海🌟全世界最可爱的星酱",
+        "pinned_tweet_id": "2095993511200039058",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782645819965046784/1788555785",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1832400418087038979/-PB1aydX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 352,
+          "following_count": 172,
+          "like_count": 1708,
+          "listed_count": 0,
+          "media_count": 175,
+          "tweet_count": 983
+        },
+        "url": "https://t.co/I4IHFhQo8j",
+        "username": "MyBelovedOvO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

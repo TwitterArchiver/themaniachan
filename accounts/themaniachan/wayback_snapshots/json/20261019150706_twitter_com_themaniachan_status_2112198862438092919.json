@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112198855358042112"
+      ]
+    },
+    "author_id": "2047687133708599296",
+    "conversation_id": "2111826647360077887",
+    "created_at": "2026-10-19T15:07:06.000Z",
+    "display_text_range": [
+      8,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T16:07:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112198862438092919"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1911299855240323072",
+          "start": 0,
+          "username": "st_lbl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/YArwPFJVSE",
+          "end": 35,
+          "expanded_url": "https://x.com/themaniachan/status/2112198862438092919/photo/1",
+          "media_key": "3_2112198855358042112",
+          "start": 12,
+          "url": "https://t.co/YArwPFJVSE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112198862438092919",
+    "in_reply_to_user_id": "1911299855240323072",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112198855358042112"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112138766370611491",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@st_lbl 这个呀 https://t.co/YArwPFJVSE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1598,
+        "media_key": "3_2112198855358042112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVAJqwSaUAAGAoT.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112198855358042112"
+          ]
+        },
+        "author_id": "2047687133708599296",
+        "conversation_id": "2111826647360077887",
+        "created_at": "2026-10-19T15:07:06.000Z",
+        "display_text_range": [
+          8,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T16:07:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112198862438092919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1911299855240323072",
+              "start": 0,
+              "username": "st_lbl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YArwPFJVSE",
+              "end": 35,
+              "expanded_url": "https://x.com/themaniachan/status/2112198862438092919/photo/1",
+              "media_key": "3_2112198855358042112",
+              "start": 12,
+              "url": "https://t.co/YArwPFJVSE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112198862438092919",
+        "in_reply_to_user_id": "1911299855240323072",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112198855358042112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112138766370611491",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@st_lbl 这个呀 https://t.co/YArwPFJVSE"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1911299855240323072",
+        "conversation_id": "2111826647360077887",
+        "created_at": "2026-10-19T11:08:18.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T12:08:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112138766370611491"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2047687133708599296",
+              "start": 0,
+              "username": "themaniachan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112138766370611491",
+        "in_reply_to_user_id": "2047687133708599296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111826647360077887",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@themaniachan 老大求图纸呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2112198862438092919",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 349,
+          "like_count": 3142,
+          "listed_count": 0,
+          "media_count": 403,
+          "tweet_count": 2422
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-13T06:06:28.000Z",
+        "description": "10年，一个很温良的人，女，休学高中生，欢迎找我玩",
+        "id": "1911299855240323072",
+        "is_identity_verified": false,
+        "location": "Southern District, Hong Kong",
+        "most_recent_tweet_id": "2112138766370611491",
+        "name": "不凉，。。",
+        "pinned_tweet_id": "2054969860149678235",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1911299855240323072/1778795158",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034604168254783488/E4A8KYOe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 224,
+          "like_count": 1646,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 123
+        },
+        "url": "",
+        "username": "st_lbl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

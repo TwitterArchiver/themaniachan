@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111571469050474496"
+      ],
+      "media_source_tweet_id": [
+        "2111571477359452430"
+      ]
+    },
+    "author_id": "2047687133708599296",
+    "conversation_id": "2111847817685975072",
+    "created_at": "2026-10-18T15:52:10.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T16:52:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111847817685975072"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2039759103665278976",
+          "start": 3,
+          "username": "ErosandThanato"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gkUbajv1IU",
+          "end": 83,
+          "expanded_url": "https://x.com/ErosandThanato/status/2111571477359452430/photo/1",
+          "media_key": "3_2111571469050474496",
+          "start": 60,
+          "url": "https://t.co/gkUbajv1IU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111847817685975072",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111571469050474496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111571477359452430",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ErosandThanato: 这里是间歇性二号机！ 因为前世的号被同行恶意举报已经没了所以想寻回互foQAQ https://t.co/gkUbajv1IU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2565,
+        "media_key": "3_2111571469050474496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU3PEEKacAAejAG.jpg",
+        "width": 1849
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111571469050474496"
+          ],
+          "media_source_tweet_id": [
+            "2111571477359452430"
+          ]
+        },
+        "author_id": "2047687133708599296",
+        "conversation_id": "2111847817685975072",
+        "created_at": "2026-10-18T15:52:10.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T16:52:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111847817685975072"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2039759103665278976",
+              "start": 3,
+              "username": "ErosandThanato"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gkUbajv1IU",
+              "end": 83,
+              "expanded_url": "https://x.com/ErosandThanato/status/2111571477359452430/photo/1",
+              "media_key": "3_2111571469050474496",
+              "start": 60,
+              "url": "https://t.co/gkUbajv1IU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111847817685975072",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111571469050474496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111571477359452430",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ErosandThanato: 这里是间歇性二号机！ 因为前世的号被同行恶意举报已经没了所以想寻回互foQAQ https://t.co/gkUbajv1IU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111571469050474496"
+          ]
+        },
+        "author_id": "2039759103665278976",
+        "conversation_id": "2111571477359452430",
+        "created_at": "2026-10-17T21:34:05.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T22:34:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111571477359452430"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gkUbajv1IU",
+              "end": 63,
+              "expanded_url": "https://x.com/ErosandThanato/status/2111571477359452430/photo/1",
+              "media_key": "3_2111571469050474496",
+              "start": 40,
+              "url": "https://t.co/gkUbajv1IU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111571477359452430",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111571469050474496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 966,
+          "like_count": 14,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "这里是间歇性二号机！ 因为前世的号被同行恶意举报已经没了所以想寻回互foQAQ https://t.co/gkUbajv1IU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2111847817685975072",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 349,
+          "like_count": 3121,
+          "listed_count": 0,
+          "media_count": 400,
+          "tweet_count": 2412
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-02T17:37:46.000Z",
+        "description": "前世@jianxiexingnb\n雪尘贩卖中 私信问价 买五送一  暂不加墙内\n间歇性 叫我墨水和🦭都可以/女♀️/10高中/双相I型/od/🩸🔪/无性恋/超级喜欢互动/全性别友好/文艺逼/同类互fo✧٩(ˊωˋ*)و✧/直fo就🉑 看到了就会回  没有回的请私信/问我匿名问答↓可以获得我的亲手手写回答加海豹画",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "jianxiexingnb"
+              }
+            ]
+          }
+        },
+        "id": "2039759103665278976",
+        "is_identity_verified": false,
+        "location": "超脫於宇宙之外",
+        "most_recent_tweet_id": "2111846913960198357",
+        "name": "间歇性2.0🦭",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039759103665278976/1778562730",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111568591548252160/HV6cdgY7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 54,
+          "like_count": 48,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 12
+        },
+        "url": "",
+        "username": "ErosandThanato",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

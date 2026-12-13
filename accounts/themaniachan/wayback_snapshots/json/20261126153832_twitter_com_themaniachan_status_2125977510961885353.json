@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125977498047660032",
+        "3_2125977504339116032"
+      ]
+    },
+    "author_id": "2047687133708599296",
+    "conversation_id": "2125977510961885353",
+    "created_at": "2026-11-26T15:38:32.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T16:38:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125977510961885353"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/SHmW0QZhoy",
+          "end": 36,
+          "expanded_url": "https://x.com/themaniachan/status/2125977510961885353/photo/1",
+          "media_key": "3_2125977498047660032",
+          "start": 13,
+          "url": "https://t.co/SHmW0QZhoy"
+        },
+        {
+          "display_url": "pic.x.com/SHmW0QZhoy",
+          "end": 36,
+          "expanded_url": "https://x.com/themaniachan/status/2125977510961885353/photo/2",
+          "media_key": "3_2125977504339116032",
+          "start": 13,
+          "url": "https://t.co/SHmW0QZhoy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125977510961885353",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125977498047660032"
+      },
+      {
+        "media_key": "3_2125977504339116032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "团长...一具艳尸... https://t.co/SHmW0QZhoy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2125977498047660032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYD9RUOawAAz3dr.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2125977504339116032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYD9RrqawAATgO0.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125977498047660032",
+            "3_2125977504339116032"
+          ]
+        },
+        "author_id": "2047687133708599296",
+        "conversation_id": "2125977510961885353",
+        "created_at": "2026-11-26T15:38:32.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T16:38:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125977510961885353"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SHmW0QZhoy",
+              "end": 36,
+              "expanded_url": "https://x.com/themaniachan/status/2125977510961885353/photo/1",
+              "media_key": "3_2125977498047660032",
+              "start": 13,
+              "url": "https://t.co/SHmW0QZhoy"
+            },
+            {
+              "display_url": "pic.x.com/SHmW0QZhoy",
+              "end": 36,
+              "expanded_url": "https://x.com/themaniachan/status/2125977510961885353/photo/2",
+              "media_key": "3_2125977504339116032",
+              "start": 13,
+              "url": "https://t.co/SHmW0QZhoy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125977510961885353",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125977498047660032"
+          },
+          {
+            "media_key": "3_2125977504339116032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "团长...一具艳尸... https://t.co/SHmW0QZhoy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2125977510961885353",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 974,
+          "following_count": 370,
+          "like_count": 3589,
+          "listed_count": 3,
+          "media_count": 455,
+          "tweet_count": 2785
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

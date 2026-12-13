@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2047687133708599296",
+    "conversation_id": "2109664515596099841",
+    "created_at": "2026-10-12T15:16:30.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T16:16:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109664515596099841"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2046347289531129856",
+          "start": 3,
+          "username": "kyssxzl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109664515596099841",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 392
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109292264363114831",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kyssxzl: \"Quero beber\" \nBebi: 😐\n\"Quero fumar\" \nFumei: 😐\n\"Quero fumar maconha\"\nFumei: 😐\n\"Quero tomar antidepressivo\"\nTomei: 😐\n\"Quero nam…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047687133708599296",
+        "conversation_id": "2109664515596099841",
+        "created_at": "2026-10-12T15:16:30.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T16:16:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109664515596099841"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2046347289531129856",
+              "start": 3,
+              "username": "kyssxzl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109664515596099841",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 392
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109292264363114831",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kyssxzl: \"Quero beber\" \nBebi: 😐\n\"Quero fumar\" \nFumei: 😐\n\"Quero fumar maconha\"\nFumei: 😐\n\"Quero tomar antidepressivo\"\nTomei: 😐\n\"Quero nam…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046347289531129856",
+        "conversation_id": "2109292264363114831",
+        "created_at": "2026-10-11T14:37:19.000Z",
+        "display_text_range": [
+          0,
+          227
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:37:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109292264363114831"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109292264363114831",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 11048,
+          "like_count": 942,
+          "quote_count": 18,
+          "reply_count": 10,
+          "retweet_count": 392
+        },
+        "reply_settings": "everyone",
+        "text": "\"Quero beber\" \nBebi: 😐\n\"Quero fumar\" \nFumei: 😐\n\"Quero fumar maconha\"\nFumei: 😐\n\"Quero tomar antidepressivo\"\nTomei: 😐\n\"Quero namorar\"\nNamorei: 😐\n\"Quero tirar nota boa\"\nTirei: 😐\n\"Quero viajar\"\nViajei: 😐\n\"Quero ir no cinema\"\nFui: 😐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2109664515596099841",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 346,
+          "like_count": 3023,
+          "listed_count": 0,
+          "media_count": 387,
+          "tweet_count": 2342
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T21:56:33.000Z",
+        "description": "Yo yo yo. 148-3 to the 3 to the 6 to the 9, representing the ABQ, what up, biatch?!\n \n'09",
+        "id": "2046347289531129856",
+        "is_identity_verified": false,
+        "location": "🇧🇷🇺🇸",
+        "most_recent_tweet_id": "2109643663726768396",
+        "name": "jesse pinkman real oficial",
+        "pinned_tweet_id": "2109292264363114831",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046347289531129856/1785271424",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108910610465402880/g4rIAWCW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 93,
+          "following_count": 103,
+          "like_count": 2235,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 978
+        },
+        "url": "",
+        "username": "kyssxzl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

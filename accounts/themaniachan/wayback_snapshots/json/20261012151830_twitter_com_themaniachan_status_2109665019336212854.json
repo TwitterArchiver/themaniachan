@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109372325892358144"
+      ],
+      "media_source_tweet_id": [
+        "2109372334847181169"
+      ]
+    },
+    "author_id": "2047687133708599296",
+    "conversation_id": "2109665019336212854",
+    "created_at": "2026-10-12T15:18:30.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T16:18:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109665019336212854"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1727239576664588288",
+          "start": 3,
+          "username": "iaa3i"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dMLBbRD9Ao",
+          "end": 61,
+          "expanded_url": "https://x.com/iaa3i/status/2109372334847181169/photo/1",
+          "media_key": "3_2109372325892358144",
+          "start": 38,
+          "url": "https://t.co/dMLBbRD9Ao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109665019336212854",
+    "lang": "ar",
+    "media_metadata": [
+      {
+        "media_key": "3_2109372325892358144"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6317
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109372334847181169",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iaa3i: (احتياجات المرأة الأساسية) https://t.co/dMLBbRD9Ao"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 779,
+        "media_key": "3_2109372325892358144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUX-9FfagAAvxGq.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109372325892358144"
+          ],
+          "media_source_tweet_id": [
+            "2109372334847181169"
+          ]
+        },
+        "author_id": "2047687133708599296",
+        "conversation_id": "2109665019336212854",
+        "created_at": "2026-10-12T15:18:30.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T16:18:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109665019336212854"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1727239576664588288",
+              "start": 3,
+              "username": "iaa3i"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dMLBbRD9Ao",
+              "end": 61,
+              "expanded_url": "https://x.com/iaa3i/status/2109372334847181169/photo/1",
+              "media_key": "3_2109372325892358144",
+              "start": 38,
+              "url": "https://t.co/dMLBbRD9Ao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109665019336212854",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "3_2109372325892358144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6317
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109372334847181169",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @iaa3i: (احتياجات المرأة الأساسية) https://t.co/dMLBbRD9Ao"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109372325892358144"
+          ]
+        },
+        "author_id": "1727239576664588288",
+        "conversation_id": "2109372334847181169",
+        "created_at": "2026-10-11T19:55:29.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T20:55:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109372334847181169"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dMLBbRD9Ao",
+              "end": 50,
+              "expanded_url": "https://x.com/iaa3i/status/2109372334847181169/photo/1",
+              "media_key": "3_2109372325892358144",
+              "start": 27,
+              "url": "https://t.co/dMLBbRD9Ao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109372334847181169",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "3_2109372325892358144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 804,
+          "impression_count": 270766,
+          "like_count": 34217,
+          "quote_count": 118,
+          "reply_count": 49,
+          "retweet_count": 6317
+        },
+        "reply_settings": "everyone",
+        "text": "(احتياجات المرأة الأساسية) https://t.co/dMLBbRD9Ao"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2109665019336212854",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 346,
+          "like_count": 3028,
+          "listed_count": 0,
+          "media_count": 387,
+          "tweet_count": 2343
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-22T08:16:34.000Z",
+        "description": "",
+        "id": "1727239576664588288",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109409281858838830",
+        "name": "Mi",
+        "pinned_tweet_id": "2106853055023214654",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1727239576664588288/1750451397",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1992312943543980033/S11ts9jS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37953,
+          "following_count": 323,
+          "like_count": 2594,
+          "listed_count": 3,
+          "media_count": 48,
+          "tweet_count": 1269
+        },
+        "url": "",
+        "username": "iaa3i",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

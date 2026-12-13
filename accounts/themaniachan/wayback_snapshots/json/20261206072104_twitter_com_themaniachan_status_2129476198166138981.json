@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129327865606901761"
+      ],
+      "media_source_tweet_id": [
+        "2129327871374082520"
+      ]
+    },
+    "author_id": "2047687133708599296",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2129476198166138981",
+    "created_at": "2026-12-06T07:21:04.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T08:21:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129476198166138981"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1167097448730374144",
+          "start": 3,
+          "username": "kiereme"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nOPd4c2f0V",
+          "end": 36,
+          "expanded_url": "https://x.com/kiereme/status/2129327871374082520/photo/1",
+          "media_key": "3_2129327865606901761",
+          "start": 13,
+          "url": "https://t.co/nOPd4c2f0V"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129476198166138981",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2129327865606901761"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17207
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129327871374082520",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kiereme: https://t.co/nOPd4c2f0V"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 593,
+        "media_key": "3_2129327865606901761",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYzkaX_XEAE7CoV.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129327865606901761"
+          ],
+          "media_source_tweet_id": [
+            "2129327871374082520"
+          ]
+        },
+        "author_id": "2047687133708599296",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129476198166138981",
+        "created_at": "2026-12-06T07:21:04.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T08:21:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129476198166138981"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1167097448730374144",
+              "start": 3,
+              "username": "kiereme"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nOPd4c2f0V",
+              "end": 36,
+              "expanded_url": "https://x.com/kiereme/status/2129327871374082520/photo/1",
+              "media_key": "3_2129327865606901761",
+              "start": 13,
+              "url": "https://t.co/nOPd4c2f0V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129476198166138981",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2129327865606901761"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17207
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129327871374082520",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kiereme: https://t.co/nOPd4c2f0V"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129327865606901761"
+          ]
+        },
+        "author_id": "1167097448730374144",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129327871374082520",
+        "created_at": "2026-12-05T21:31:40.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T22:31:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129327871374082520"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nOPd4c2f0V",
+              "end": 23,
+              "expanded_url": "https://x.com/kiereme/status/2129327871374082520/photo/1",
+              "media_key": "3_2129327865606901761",
+              "start": 0,
+              "url": "https://t.co/nOPd4c2f0V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129327871374082520",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2129327865606901761"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5509,
+          "impression_count": 638187,
+          "like_count": 75069,
+          "quote_count": 409,
+          "reply_count": 78,
+          "retweet_count": 17207
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/nOPd4c2f0V"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2129476198166138981",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 974,
+          "following_count": 372,
+          "like_count": 3674,
+          "listed_count": 3,
+          "media_count": 467,
+          "tweet_count": 2847
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-29T15:31:40.000Z",
+        "description": "el demonio toma forma humana en mí",
+        "id": "1167097448730374144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129327871374082520",
+        "name": "riri ♡",
+        "pinned_tweet_id": "2097424421434638375",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1167097448730374144/1772989773",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113195394930778113/p7sTBqKB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29089,
+          "following_count": 85,
+          "like_count": 113221,
+          "listed_count": 27,
+          "media_count": 1716,
+          "tweet_count": 25032
+        },
+        "url": "",
+        "username": "kiereme",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

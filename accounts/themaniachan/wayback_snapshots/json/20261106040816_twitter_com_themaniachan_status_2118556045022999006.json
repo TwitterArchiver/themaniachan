@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2047687133708599296",
+    "conversation_id": "2118556045022999006",
+    "created_at": "2026-11-06T04:08:16.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T05:08:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118556045022999006"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2114936418632077312",
+          "start": 3,
+          "username": "Yuleth1xtx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118556045022999006",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117553089284862010",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @Yuleth1xtx: 你们好呀！我叫乐乐呀 欢迎你们入我门槛呀🥺\n会认真对待每一个人！\n🚪66好友位\n🚪199可以天天聊天呀\n🚪其余陪伴请私信我\n（女生不用过可互fo互转）\n07 大二｜地雷系｜重抑重焦｜ip江苏｜双性恋｜我割我o｜努力让自己越来越好\n或许可以帮到你：…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1333,
+        "media_key": "3_2117553043516588032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMPRhfagAAL7Sc.jpg",
+        "width": 890
+      },
+      {
+        "height": 2304,
+        "media_key": "3_2117553054107176960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMPSI8aEAAL-IZ.jpg",
+        "width": 3439
+      },
+      {
+        "height": 1426,
+        "media_key": "3_2117553069194170368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMPTBJbUAAg26y.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1664,
+        "media_key": "3_2117553076668452864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMPTc_b0AAHPr_.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047687133708599296",
+        "conversation_id": "2118556045022999006",
+        "created_at": "2026-11-06T04:08:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T05:08:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118556045022999006"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2114936418632077312",
+              "start": 3,
+              "username": "Yuleth1xtx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118556045022999006",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117553089284862010",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @Yuleth1xtx: 你们好呀！我叫乐乐呀 欢迎你们入我门槛呀🥺\n会认真对待每一个人！\n🚪66好友位\n🚪199可以天天聊天呀\n🚪其余陪伴请私信我\n（女生不用过可互fo互转）\n07 大二｜地雷系｜重抑重焦｜ip江苏｜双性恋｜我割我o｜努力让自己越来越好\n或许可以帮到你：…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117553043516588032",
+            "3_2117553054107176960",
+            "3_2117553069194170368",
+            "3_2117553076668452864"
+          ]
+        },
+        "author_id": "2114936418632077312",
+        "conversation_id": "2117553089284862010",
+        "created_at": "2026-11-03T09:42:53.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T10:31:08.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117550133944730012",
+          "2117553089284862010"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J4kC3tjeBu",
+              "end": 147,
+              "expanded_url": "https://x.com/Yuleth1xtx/status/2117553089284862010/photo/1",
+              "media_key": "3_2117553043516588032",
+              "start": 124,
+              "url": "https://t.co/J4kC3tjeBu"
+            },
+            {
+              "display_url": "pic.x.com/J4kC3tjeBu",
+              "end": 147,
+              "expanded_url": "https://x.com/Yuleth1xtx/status/2117553089284862010/photo/1",
+              "media_key": "3_2117553054107176960",
+              "start": 124,
+              "url": "https://t.co/J4kC3tjeBu"
+            },
+            {
+              "display_url": "pic.x.com/J4kC3tjeBu",
+              "end": 147,
+              "expanded_url": "https://x.com/Yuleth1xtx/status/2117553089284862010/photo/1",
+              "media_key": "3_2117553069194170368",
+              "start": 124,
+              "url": "https://t.co/J4kC3tjeBu"
+            },
+            {
+              "display_url": "pic.x.com/J4kC3tjeBu",
+              "end": 147,
+              "expanded_url": "https://x.com/Yuleth1xtx/status/2117553089284862010/photo/1",
+              "media_key": "3_2117553076668452864",
+              "start": 124,
+              "url": "https://t.co/J4kC3tjeBu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117553089284862010",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117553043516588032"
+          },
+          {
+            "media_key": "3_2117553054107176960"
+          },
+          {
+            "media_key": "3_2117553069194170368"
+          },
+          {
+            "media_key": "3_2117553076668452864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "你们好呀！我叫乐乐呀 欢迎你们入我门槛呀🥺\n会认真对待每一个人！\n🚪66好友位\n🚪199可以天天聊天呀\n🚪其余陪伴请私信我\n（女生不用过可互fo互转）\n07 大二｜地雷系｜重抑重焦｜ip江苏｜双性恋｜我割我o｜努力让自己越来越好\n或许可以帮到你：\n🔮占卜/算命/倾诉/疗愈/陪你打游戏/给你准备礼物｜我很温柔会经常找你\n 不线下不约炮不聊骚"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 38944,
+          "like_count": 108,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 19
+        },
+        "reply_settings": "following",
+        "text": "你们好呀！我叫乐乐呀 欢迎你们入我门槛呀🥺\n会认真对待每一个人！\n🚪66好友位\n🚪199可以天天聊天呀\n🚪其余陪伴请私信我\n（女生不用过可互fo互转）\n07 大二｜地雷系｜重抑重焦｜ip江苏｜双性恋｜我割我o｜努力让自己越来越好\n或许可以帮到你： https://t.co/J4kC3tjeBu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2118556045022999006",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 888,
+          "following_count": 352,
+          "like_count": 3293,
+          "listed_count": 0,
+          "media_count": 420,
+          "tweet_count": 2531
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T04:26:45.000Z",
+        "description": "我喜欢互动₌᳐ ᗜ ֊ ᗜ ₌᳐\n提问箱：https://t.co/L7mRpxQkEZ\n谢谢宝宝喵🥺只收口令 纯绿纯绿纯绿！\n🚪66加v好友位\n🚪199我要找你一辈子！\n🚪其余陪伴请私信我\n 不线下不约炮不聊骚\n碎碎念/占卜/疗愈/餐券/cod/第五/蛋仔",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuleth14292",
+                "end": 44,
+                "expanded_url": "https://ngl.link/yuleth14292",
+                "start": 21,
+                "url": "https://t.co/L7mRpxQkEZ"
+              }
+            ]
+          }
+        },
+        "id": "2114936418632077312",
+        "is_identity_verified": false,
+        "location": "东京",
+        "most_recent_tweet_id": "2118390528475803905",
+        "name": "Yuleth（欢迎互fo互转）",
+        "pinned_tweet_id": "2117553089284862010",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114936418632077312/1793075440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114937802500825088/9YTJYDhi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 443,
+          "following_count": 199,
+          "like_count": 1244,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 712
+        },
+        "url": "",
+        "username": "Yuleth1xtx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

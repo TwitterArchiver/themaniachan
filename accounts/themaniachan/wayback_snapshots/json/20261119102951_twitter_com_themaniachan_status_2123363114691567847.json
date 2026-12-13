@@ -1,0 +1,441 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2122245863871336448"
+      ],
+      "media_source_tweet_id": [
+        "2122291092242538573"
+      ]
+    },
+    "author_id": "2047687133708599296",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2123363114691567847",
+    "created_at": "2026-11-19T10:29:51.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T11:29:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123363114691567847"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "848111323",
+          "start": 3,
+          "username": "Wele_ro"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jMyzZ18zH2",
+          "end": 83,
+          "expanded_url": "https://x.com/hardestgifs/status/2122291092242538573/photo/1",
+          "media_key": "16_2122245863871336448",
+          "start": 60,
+          "url": "https://t.co/jMyzZ18zH2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123363114691567847",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "16_2122245863871336448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 427
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123047532167078359",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Wele_ro: No tengo nada que decir me gusta este gato pan\nhttps://t.co/jMyzZ18zH2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 200,
+        "media_key": "16_2122245863871336448",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXO7XnoX0AAQqjK.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXO7XnoX0AAQqjK.mp4"
+          }
+        ],
+        "width": 200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2122245863871336448"
+          ],
+          "media_source_tweet_id": [
+            "2122291092242538573"
+          ]
+        },
+        "author_id": "2047687133708599296",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2123363114691567847",
+        "created_at": "2026-11-19T10:29:51.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T11:29:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123363114691567847"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "848111323",
+              "start": 3,
+              "username": "Wele_ro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jMyzZ18zH2",
+              "end": 83,
+              "expanded_url": "https://x.com/hardestgifs/status/2122291092242538573/photo/1",
+              "media_key": "16_2122245863871336448",
+              "start": 60,
+              "url": "https://t.co/jMyzZ18zH2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123363114691567847",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2122245863871336448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 427
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123047532167078359",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Wele_ro: No tengo nada que decir me gusta este gato pan\nhttps://t.co/jMyzZ18zH2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2122245863871336448"
+          ],
+          "media_source_tweet_id": [
+            "2122291092242538573"
+          ]
+        },
+        "author_id": "848111323",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2123047532167078359",
+        "created_at": "2026-11-18T13:35:50.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T14:35:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123047532167078359"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jMyzZ18zH2",
+              "end": 70,
+              "expanded_url": "https://x.com/hardestgifs/status/2122291092242538573/photo/1",
+              "media_key": "16_2122245863871336448",
+              "start": 47,
+              "url": "https://t.co/jMyzZ18zH2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123047532167078359",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2122245863871336448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 385,
+          "impression_count": 86328,
+          "like_count": 5569,
+          "quote_count": 3,
+          "reply_count": 16,
+          "retweet_count": 427
+        },
+        "reply_settings": "everyone",
+        "text": "No tengo nada que decir me gusta este gato pan\nhttps://t.co/jMyzZ18zH2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2122245863871336448"
+          ]
+        },
+        "author_id": "412997648",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122291092242538573",
+        "created_at": "2026-11-16T11:30:01.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T12:30:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122291092242538573"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/c1CCwsstLS",
+              "end": 23,
+              "expanded_url": "https://x.com/hardestgifs/status/2122291092242538573/photo/1",
+              "media_key": "16_2122245863871336448",
+              "start": 0,
+              "url": "https://t.co/c1CCwsstLS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122291092242538573",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2122245863871336448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36964,
+          "impression_count": 11666181,
+          "like_count": 321893,
+          "quote_count": 1271,
+          "reply_count": 605,
+          "retweet_count": 27141
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/c1CCwsstLS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2123363114691567847",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 961,
+          "following_count": 362,
+          "like_count": 3513,
+          "listed_count": 2,
+          "media_count": 444,
+          "tweet_count": 2717
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-09-26T20:53:21.000Z",
+        "description": "Después esos ratitos po son pa ti\n\n(El to' es ponerse)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtu.be/-crgQGdpZR0",
+                "end": 23,
+                "expanded_url": "https://youtu.be/-crgQGdpZR0",
+                "start": 0,
+                "url": "https://t.co/wJ4v3Q0RGc"
+              }
+            ]
+          }
+        },
+        "id": "848111323",
+        "is_identity_verified": false,
+        "location": "Sentaíto en tu casapuerta",
+        "most_recent_tweet_id": "2123332118579192140",
+        "name": "Perdío Primavera Edition🚶",
+        "pinned_tweet_id": "1547898101075087362",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/848111323/1566786295",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065198720128274432/-UCkObwS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 442,
+          "following_count": 636,
+          "like_count": 225200,
+          "listed_count": 11,
+          "media_count": 4724,
+          "tweet_count": 73537
+        },
+        "url": "https://t.co/wJ4v3Q0RGc",
+        "username": "Wele_ro",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

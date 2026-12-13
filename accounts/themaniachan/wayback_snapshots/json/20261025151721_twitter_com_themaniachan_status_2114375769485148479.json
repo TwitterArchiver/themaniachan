@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114143312118521856"
+      ],
+      "media_source_tweet_id": [
+        "2114143316627632263"
+      ]
+    },
+    "author_id": "2047687133708599296",
+    "conversation_id": "2114375769485148479",
+    "created_at": "2026-10-25T15:17:21.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T16:17:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114375769485148479"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2047454675230769152",
+          "start": 3,
+          "username": "rurika2006"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oGeFe7Yl88",
+          "end": 71,
+          "expanded_url": "https://x.com/rurika2006/status/2114143316627632263/photo/1",
+          "media_key": "3_2114143312118521856",
+          "start": 48,
+          "url": "https://t.co/oGeFe7Yl88"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114375769485148479",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114143312118521856"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114143316627632263",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rurika2006: 新置顶\n查成分重合度高会回fo\n如果怀疑是人机/黄会移除或拉黑 https://t.co/oGeFe7Yl88"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2114143312118521856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVbyJCMXoAASlcy.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114143312118521856"
+          ],
+          "media_source_tweet_id": [
+            "2114143316627632263"
+          ]
+        },
+        "author_id": "2047687133708599296",
+        "conversation_id": "2114375769485148479",
+        "created_at": "2026-10-25T15:17:21.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:17:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114375769485148479"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2047454675230769152",
+              "start": 3,
+              "username": "rurika2006"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oGeFe7Yl88",
+              "end": 71,
+              "expanded_url": "https://x.com/rurika2006/status/2114143316627632263/photo/1",
+              "media_key": "3_2114143312118521856",
+              "start": 48,
+              "url": "https://t.co/oGeFe7Yl88"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114375769485148479",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114143312118521856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114143316627632263",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rurika2006: 新置顶\n查成分重合度高会回fo\n如果怀疑是人机/黄会移除或拉黑 https://t.co/oGeFe7Yl88"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114143312118521856"
+          ]
+        },
+        "author_id": "2047454675230769152",
+        "conversation_id": "2114143316627632263",
+        "created_at": "2026-10-24T23:53:40.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T00:53:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114143316627632263"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oGeFe7Yl88",
+              "end": 55,
+              "expanded_url": "https://x.com/rurika2006/status/2114143316627632263/photo/1",
+              "media_key": "3_2114143312118521856",
+              "start": 32,
+              "url": "https://t.co/oGeFe7Yl88"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114143316627632263",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114143312118521856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 815,
+          "like_count": 38,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "新置顶\n查成分重合度高会回fo\n如果怀疑是人机/黄会移除或拉黑 https://t.co/oGeFe7Yl88"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TG",
+              "full_name": "Togo",
+              "geo": {
+                "coordinates": [
+                  1.16667,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n恋爱中💗\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2114375769485148479",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 882,
+          "following_count": 349,
+          "like_count": 3225,
+          "listed_count": 0,
+          "media_count": 410,
+          "tweet_count": 2468
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T23:16:59.000Z",
+        "description": "流されながら 揺れながら\n06｜双相｜自伤｜\n精神状态美丽，查成分互fo~",
+        "id": "2047454675230769152",
+        "is_identity_verified": false,
+        "location": "utc-5",
+        "most_recent_tweet_id": "2114218733530919307",
+        "name": "琉璃花",
+        "pinned_tweet_id": "2114143316627632263",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047454675230769152/1791389812",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101841146292944896/1vpXJXT-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 316,
+          "following_count": 342,
+          "like_count": 8408,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 1789
+        },
+        "url": "",
+        "username": "rurika2006",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
